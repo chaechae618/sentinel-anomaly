@@ -12,7 +12,7 @@
 
 | 🎯 Problem | 🛠️ What I built | 📈 Result |
 |:--|:--|:--|
-| Without labels, a user cannot tell whether an anomaly detector's flags mean anything | Six detectors from different families, a vote over the four point detectors, and self-evaluation by injecting 10 known spikes | Consensus F1 **0.889** on its own injected spikes, **0.944** on fresh 4 to 7 sd spikes<br>Drops to **0.452** for subtle 2 to 3 sd spikes<br>Demo: **2 of 4** real events caught |
+| Without labels, a user cannot tell whether an anomaly detector's flags mean anything | Six detectors from different families, a vote over the four point detectors, and self-evaluation by injecting 10 known spikes | Consensus F1 **0.889** on its own injected spikes, **0.944** on fresh 4 to 7 sd spikes<br>Drops to **0.452** for subtle 2 to 3 sd spikes<br>Demo file: **2 of 4** planted events caught |
 
 | | |
 |---|---|
@@ -87,7 +87,7 @@ flowchart LR
 ## 📊 Evaluation
 
 > [!IMPORTANT]
-> The self-score (F1 **0.889**) holds on fresh spikes of the same size (**0.944**) but falls to **0.649** at 3 to 4 sd and **0.452** at 2 to 3 sd. On the demo file the vote catches **2 of 4** real events.
+> The self-score (F1 **0.889**) holds on fresh spikes of the same size (**0.944**) but falls to **0.649** at 3 to 4 sd and **0.452** at 2 to 3 sd. On the demo file's own planted anomalies the vote catches **2 of 4** events.
 
 ### What the app reports, and why it is an upper bound
 
