@@ -1,0 +1,11 @@
+SENTINEL detectors with thresholds frozen after the app's own tuning step
+thresholds: Robust Z-Score 0.50, IQR Fence 0.50, Isolation Forest 0.71, Forecast Residual 0.50
+
+detector                in-app F1  new 4-7sd  new 3-4sd  new 2-3sd    demo F1     events      flags
+Robust Z-Score              0.889      0.910      0.532      0.379      0.571        2/4         29
+IQR Fence                   0.571      0.757      0.527      0.301      0.615        1/4         12
+Isolation Forest            0.762      0.680      0.401      0.247      0.612        1/4         22
+Forecast Residual           0.947      0.973      0.838      0.744      0.187        3/4          5
+Consensus (2 votes)         0.889      0.944      0.649      0.452      0.727        2/4         17
+
+demo series: 480 points, 27 anomalous in 4 events
