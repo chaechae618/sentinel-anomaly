@@ -43,6 +43,7 @@ Two design questions followed: how to combine detectors so their blind spots cov
 ## 🏗️ Architecture
 
 ```mermaid
+%%{init: {"htmlLabels": false}}%%
 flowchart LR
     U(["📄 CSV upload"]):::input --> V["🔢 Pick time column<br/>and variable"]:::rule
     V --> D1["📐 Robust z-score"]:::ai
